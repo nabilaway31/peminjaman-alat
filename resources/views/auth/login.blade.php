@@ -4,9 +4,11 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>SIMINLAB - Login</title>
+    {{-- Ubah Title sesuai nama aplikasi baru Anda --}}
+    <title>Login - Pena Ilmu</title> 
+    
     <link rel="shortcut icon" type="image/png"
-        href="{{ asset('template-admin/src/assets/images/logos/favicon.png') }}" />
+        href="{{ asset('template-admin/src/assets/images/logos/favicon-baru.png') }}" />
     <link rel="stylesheet" href="{{ asset('template-admin/src/assets/css/styles.min.css') }}" />
 </head>
 
@@ -21,10 +23,22 @@
                         <div class="card mb-0">
                             <div class="card-body">
                                 <a href="#" class="text-nowrap logo-img text-center d-block py-3 w-100">
-                                    <img src="{{ asset('template-admin/src/assets/images/logos/logo.png') }}"
-                                        width="180" alt="">
+                                    {{-- 
+                                        PENTING: 
+                                        1. Siapkan file logo baru Anda.
+                                        2. Beri nama file tersebut "logo-baru.png".
+                                        3. Simpan di folder: public/template-admin/src/assets/images/logos/
+                                    --}}
+                                    <img src="{{ asset('template-admin/src/assets/images/logos/logo-baru.png') }}"
+                                        width="180" alt="Logo Aplikasi">
+                                    
+                                    {{-- OPSI: Jika ingin menampilkan Nama Aplikasi sebagai TEKS (bukan gambar), hapus tanda komentar di bawah ini: --}}
+                                    {{-- <h3 class="fw-bold mt-2">NAMA APLIKASI</h3> --}}
                                 </a>
-                                <p class="text-center">Sistem Inventaris dan Peminjaman Laboratorium</p>
+                                
+                                {{-- Mengganti sub-judul agar sesuai dengan project "Peminjaman Barang" --}}
+                                <p class="text-center">Sistem Peminjaman Barang</p>
+                                
                                 <form method="POST" action="{{ route('login') }}">
                                     @csrf
                                     <div class="mb-3">

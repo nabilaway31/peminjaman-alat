@@ -1,4 +1,4 @@
-# 📚 SIMINLAB - Sistem Informasi Peminjaman Alat Laboratorium
+# 📚 Pena Ilmu - Sistem Informasi Peminjaman Alat Laboratorium
 
 Aplikasi web berbasis Laravel untuk mengelola peminjaman alat laboratorium dengan sistem multi-role (Admin, Petugas, Peminjam).
 
@@ -24,9 +24,9 @@ Aplikasi web berbasis Laravel untuk mengelola peminjaman alat laboratorium denga
 
 ## 1. Pengantar dan Fitur
 
-### Apa itu SIMINLAB?
+### Apa itu Pena Ilmu?
 
-SIMINLAB adalah sistem informasi berbasis web yang membantu pengelolaan peminjaman alat di laboratorium. Sistem ini dirancang untuk:
+Pena Ilmu adalah sistem informasi berbasis web yang membantu pengelolaan peminjaman alat di laboratorium. Sistem ini dirancang untuk:
 
 - **Mencatat** semua alat yang tersedia di laboratorium
 - **Mengelola** proses peminjaman dan pengembalian alat
@@ -631,7 +631,7 @@ Letakkan file template di folder `public/template-admin/`.
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>SIMINLAB - {{ $title ?? 'Dashboard' }}</title>
+    <title>Pena Ilmu - {{ $title ?? 'Dashboard' }}</title>
     <link rel="stylesheet" href="{{ asset('template-admin/src/assets/css/styles.min.css') }}" />
     <link rel="stylesheet" href="https://cdn.datatables.net/2.3.4/css/dataTables.dataTables.css" />
     @yield('css')
@@ -2334,7 +2334,7 @@ foreach ($peminjaman->detailPeminjamans as $detail) {
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
-│                          ALUR KERJA SIMINLAB                             │
+│                          ALUR KERJA Pena Ilmu                             │
 ├──────────────────────────────────────────────────────────────────────────┤
 │                                                                          │
 │  ┌─────────────┐                                                         │
