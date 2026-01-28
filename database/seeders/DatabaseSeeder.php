@@ -40,7 +40,7 @@ class DatabaseSeeder extends Seeder
 
         $peminjam = \App\Models\User::create([
             'name' => 'Peminjam',
-            'email' => 'budi@gmail.com',
+            'email' => 'nabila@gmail.com',
             'password' => bcrypt('peminjam'),
             'role' => 'peminjam',
             'alamat' => 'Jl. Melati No. 5',
